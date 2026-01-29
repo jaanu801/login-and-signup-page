@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aruba | Auth</title>
+  <link rel="stylesheet" href="./style.css"> 
+</head>
+
+<body>
+
+  <div class="card">
+
+    <!-- Login page-->
+    <div id="login">
+      <div class="brand">Aruba</div>
+
+      <form id="loginform">
+        <input type="email" id="loginemail" placeholder="Email address">
+        <div class="error" id="loginemailerr">Email is required</div>
+
+        <input type="password" id="loginpass" placeholder="Password">
+        <div class="error" id="loginpasserr">Password is required</div>
+
+        <button type="submit">Log In</button>
+      </form>
+
+      <a class="link underline" onclick="showforgot()">Forgot Password?</a>
+
+      <a class="link">
+        Don't have an account?
+        <span class="underline" onclick="showsignup()"> Sign up</span>
+      </a>
+    </div>
+
+    <!-- Signup page -->
+    <div id="signup" style="display:none;">
+      <div class="brand">Aruba</div>
+
+      <form id="signupform">
+        <input id="firstname" placeholder="First Name">
+        <div class="error" id="firsterr">First name required</div>
+
+        <input id="lastname" placeholder="Last Name">
+        <div class="error" id="lasterr">Last name required</div>
+
+        <input type="tel" id="phone" placeholder="Phone Number">
+        <div class="error" id="phoneerr">Phone number required</div>
+
+        <input type="email" id="signupemail" placeholder="Email address">
+        <div class="error" id="signupemailerr">Email required</div>
+
+        <input type="password" id="signuppass" placeholder="Password">
+        <div class="error" id="signuppasserr">Password required</div>
+
+        <input type="password" id="confirmpass" placeholder="Confirm Password">
+        <div class="error" id="confirmerr">Passwords do not match</div>
+
+        <button type="submit">Sign Up</button>
+      </form>
+
+      <a class="link" onclick="showlogin()">Already have an account? Log in</a>
+    </div>
+
+    <!-- Forgot password-->
+    <div id="forgot" style="display:none;">
+      <div class="brand">Aruba</div>
+
+      <form id="forgotform">
+        <input type="email" id="forgotemail" placeholder="Registered Email">
+        <div class="error" id="forgotemailerr">Email required</div>
+
+        <input type="tel" id="forgotphone" placeholder="Registered Phone Number">
+        <div class="error" id="forgotphoneerr">Phone number required</div>
+
+        <input type="password" id="newpass" placeholder="New Password">
+        <div class="error" id="newpasserr">New password required</div>
+
+        <input type="password" id="confirmnewpass" placeholder="Confirm Password">
+        <div class="error" id="confirmnewerr">Passwords do not match</div>
+
+        <button type="submit">Reset Password</button>
+      </form>
+
+      <a class="link underline" onclick="showlogin()">Back to Login</a>
+    </div>
+
+    <!-- Welcome page-->
+    <div id="welcome" style="display:none;">
+      <div class="brand">Aruba</div>
+      <h2>Welcome to Aruba 🎉</h2>
+      <br>
+      <button onclick="showlogin()">Logout</button>
+    </div>
+
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
